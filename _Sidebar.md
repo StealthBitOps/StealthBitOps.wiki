@@ -29,5 +29,5 @@
 * [Brute-Forcing OWASP Juice Shop with Hydra Part 2](Brute-Forcing-OWASP-Juice-Shop-with-Hydra-Part-2)
 
 **OverTheWire - Bandit**
-* [Basic Linux Navigation & File Handling → Level 0-6](Basic Linux Navigation & File Handling → Level 0-6)
-* [System Files, Metadata & Pattern Extraction → Levels 7-12](System Files, Metadata & Pattern Extraction → Levels 7-12)
+* [Basic Linux Navigation & File Handling Level 0-6](Basic Linux Navigation & File Handling Level 0-6)
+* [System Files, Metadata & Pattern Extraction Levels 7-12](System Files, Metadata & Pattern Extraction Levels 7-12)
