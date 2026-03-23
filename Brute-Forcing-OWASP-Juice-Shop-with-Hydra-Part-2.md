@@ -113,4 +113,4 @@ This lab documented the full attack chain:
 The exercise reinforced the importance of understanding tool limitations and pivoting when automation fails. Hydra could not be used successfully here, but Burp and curl validated the finding.
 
 ---
-> ← [Back to Home](Home) |
+> ← [Back to Home](Home) | [[Next → Basic Linux Navigation & File Handling](Basic-Linux-Navigation-&-File-Handling) 
