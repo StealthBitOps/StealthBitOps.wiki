@@ -31,3 +31,6 @@
 **OverTheWire - Bandit**
 * [Basic Linux Navigation & File Handling](Basic-Linux-Navigation-&-File-Handling)
 * [System Files, Metadata & Pattern Extraction](System-File-,-Metadata-&-Pattern-Extraction)
+* [SSH Keys, Local Services & Network Interaction](SSH-Keys,-Local-Services-&-Network-Interaction)
+* [SUID Binaries, Cron Jobs & Privilege Escalation](SUID Binaries,-Cron-Jobs-&-Privilege-Escalation)
+* [Brute Forcing, Restricted Shells & Escape Techniques](Brute-Forcing,-Restricted-Shells-&-Escape-Techniques)
