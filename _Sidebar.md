@@ -34,3 +34,7 @@
 * [SSH Keys, Local Services & Network Interaction](SSH-Keys,-Local-Services-&-Network-Interaction)
 * [SUID Binaries, Cron Jobs & Privilege Escalation](SUID-Binaries,-Cron-Jobs-&-Privilege-Escalation)
 * [Brute Forcing, Restricted Shells & Escape Techniques](Brute-Forcing,-Restricted-Shells-&-Escape-Techniques)
+
+**Vuln Hub**
+* [Metasploitable 2](Pentest a Vulnerable Machine)
+* [Metasploitable 2](Full Report)
