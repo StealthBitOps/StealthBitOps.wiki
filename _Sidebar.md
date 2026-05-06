@@ -36,5 +36,5 @@
 * [Brute Forcing, Restricted Shells & Escape Techniques](Brute-Forcing,-Restricted-Shells-&-Escape-Techniques)
 
 **Vuln Hub**
-* [Metasploitable 2](Pentest-a-Vulnerable-Machine)
-* [Metasploitable 2](Full-Report)
+* [Metasploitable 2 - Pentest a Vulnerable Machine](Pentest-a-Vulnerable-Machine)
+* [Metasploitable 2 - Full-Report](Full-Report)
