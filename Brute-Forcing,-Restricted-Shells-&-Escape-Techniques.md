@@ -40,4 +40,5 @@
 This guide covers advanced exploitation and forensics for **Levels 25 through 32**. It focuses on brute-forcing authenticated daemons, escaping highly restricted shell environments using terminal and variable tricks, and performing deep inspection of Git repositories to retrieve hidden or deleted credentials.
 
 ---
-> ← [Back to Home](Home)
+
+> ← [Back to Home](Home) | [Metasploitable 2 - Pentest a Vulnerable Machine](Pentest-a-Vulnerable-Machine)
