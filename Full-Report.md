@@ -199,4 +199,4 @@ A single compromised password granted access to remote shell functionality and t
 -   Implement centralized credential management.
 ---
 
-> ← [Back to Home](Home)
+> ← [Back to Home](Home) | [Responder](Responder)
