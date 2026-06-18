@@ -62,6 +62,7 @@
 
 ####  IT & Security
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://img.shields.io/badge/-CREST%20CPSA-CC0000?style=for-the-badge&logo=crest&logoColor=white" />
   <img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/-CompTIA%20Security%2B%20ce%20Certification-EA3E3E?style=for-the-badge&logo=comptia&logoColor=white" />
   <img src="https://img.shields.io/badge/-CompTIA%20A%2B%20ce%20Certification-EE6C00?style=for-the-badge&logo=comptia&logoColor=white" />
