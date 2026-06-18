@@ -1,5 +1,30 @@
-----
+-------------------
+### Certifications
+-------------------
+
+####  IT & Security
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://img.shields.io/badge/-CREST%20CPSA-CC0000?style=for-the-badge&logo=crest&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/-CompTIA%20Security%2B%20ce%20Certification-EA3E3E?style=for-the-badge&logo=comptia&logoColor=white" />
+  <img src="https://img.shields.io/badge/-CompTIA%20A%2B%20ce%20Certification-EE6C00?style=for-the-badge&logo=comptia&logoColor=white" />
+</div>
+
+####  Project Management
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://img.shields.io/badge/-Project%20Management%20Foundations%3A%20Integration-00796B?style=for-the-badge&logo=projectlibre&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Managing%20Project%20Stakeholders-4E6E81?style=for-the-badge&logo=projectlibre&logoColor=white" />
+</div>
+
+####  Leadership & Education
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://img.shields.io/badge/-NHS%20Leadership%20Academy%20Award%20in%20Healthcare%20Leadership%20Foundations-005EB8?style=for-the-badge&logo=nhs&logoColor=white" />
+  <img src="https://img.shields.io/badge/-BEng%20General%20Engineering-3E8EDE?style=for-the-badge&logo=academia&logoColor=white" />
+</div>
+
+-------------------
 ### 🛠️ Tools
+-------------------
 
 #### Clinical Workflow
 <div>
@@ -54,30 +79,6 @@
   <img src="https://img.shields.io/badge/-Burp%20Suite-FF6600?style=for-the-badge&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/-John%20the%20Ripper-6A737B?style=for-the-badge&logo=johntheripper&logoColor=white" />
   <img src="https://img.shields.io/badge/-Nessus-00B2A9?style=for-the-badge&logo=tenable&logoColor=white" />
-</div>
-
----
-
-### Certifications
-
-####  IT & Security
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://img.shields.io/badge/-CREST%20CPSA-CC0000?style=for-the-badge&logo=crest&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CompTIA%20Security%2B%20ce%20Certification-EA3E3E?style=for-the-badge&logo=comptia&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CompTIA%20A%2B%20ce%20Certification-EE6C00?style=for-the-badge&logo=comptia&logoColor=white" />
-</div>
-
-####  Project Management
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://img.shields.io/badge/-Project%20Management%20Foundations%3A%20Integration-00796B?style=for-the-badge&logo=projectlibre&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Managing%20Project%20Stakeholders-4E6E81?style=for-the-badge&logo=projectlibre&logoColor=white" />
-</div>
-
-####  Leadership & Education
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://img.shields.io/badge/-NHS%20Leadership%20Academy%20Award%20in%20Healthcare%20Leadership%20Foundations-005EB8?style=for-the-badge&logo=nhs&logoColor=white" />
-  <img src="https://img.shields.io/badge/-BEng%20General%20Engineering-3E8EDE?style=for-the-badge&logo=academia&logoColor=white" />
 </div>
 
 ---
