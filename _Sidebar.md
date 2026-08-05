@@ -42,3 +42,4 @@
 **HackTheBox Labs**
 * [Responder](Responder)
 * [Three](Three)
+* [Vaccine](Vaccine)
