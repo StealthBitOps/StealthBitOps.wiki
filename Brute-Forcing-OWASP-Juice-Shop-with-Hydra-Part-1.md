@@ -87,4 +87,4 @@ A practical walkthrough of brute-force testing using Hydra and OWASP Juice Shop.
 And the best part? Once Hydra was running, I could leave it chipping away at passwords while I got some sleep.
 
 ---
-> ← [Back to Home](Home) | [[Next → Brute Forcing OWASP Juice Shop with Hydra Part 2](Brute-Forcing-OWASP-Juice-Shop-with-Hydra-Part-2) 
+> ← [Back to Home](Home) | [Next → Brute Forcing OWASP Juice Shop with Hydra Part 2](Brute-Forcing-OWASP-Juice-Shop-with-Hydra-Part-2) 
