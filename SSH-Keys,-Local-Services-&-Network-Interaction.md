@@ -38,4 +38,4 @@ This guide covers the advanced networking and authentication skills required for
 
 ---
 
-> ← [Back to Home](Home) | [Next → SUID Binaries, Cron Jobs & Privilege Escalation](SUID-Binaries,-Cron-Jobs-&-Privilege-Escalation)
+> ← [Back to Home](Home) | [Next → OverTheWire - Bandit: SUID Binaries, Cron Jobs & Privilege Escalation](SUID-Binaries,-Cron-Jobs-&-Privilege-Escalation)
