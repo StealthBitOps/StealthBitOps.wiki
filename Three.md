@@ -151,4 +151,4 @@ Remediation Recommendations
 
 ---
 
-> ← [Back to Home](Home) | [Next → Vaccine](Vaccine)
+> ← [Back to Home](Home) | [Next → HackTheBox Labs: Vaccine](Vaccine)
