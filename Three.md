@@ -151,4 +151,4 @@ Remediation Recommendations
 
 ---
 
-> ← [Back to Home](Home) | [Vaccine](Vaccine)
+> ← [Back to Home](Home) | [Next → Vaccine](Vaccine)
