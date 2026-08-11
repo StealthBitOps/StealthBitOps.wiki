@@ -41,4 +41,4 @@ This guide covers advanced exploitation techniques for **Levels 18 through 24**.
 
 ---
 
-> ← [Back to Home](Home) | [Next → Brute Forcing, Restricted Shells & Escape Techniques](Brute-Forcing,-Restricted-Shells-&-Escape-Techniques)
+> ← [Back to Home](Home) | [Next → OverTheWire - Bandit: Brute Forcing, Restricted Shells & Escape Techniques](Brute-Forcing,-Restricted-Shells-&-Escape-Techniques)
