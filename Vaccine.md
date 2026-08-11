@@ -253,4 +253,4 @@ Remediation Recommendations
 3. **Audit Sudo Configurations**: Restrict user privilege rules (`sudo -l`) meticulously. Eliminate unsafe sudo permissions on text editors like vi or vim that allow native command execution escapes into root environments.
 
 ---
-> ← [Back to Home](Home) | [Next → Supply Chain Attack Lab](https://github.com/StealthBitOps/supply-chain-attack-lab.git)
+> ← [Back to Home](Home) | [Next → Personal Projects: Supply Chain Attack Lab](https://github.com/StealthBitOps/supply-chain-attack-lab.git)
