@@ -47,4 +47,4 @@ This guide covers the fundamental skills required for Levels 0 through 6 __. It 
 
 ---
 
-> ← [Back to Home](Home) | [Next → System Files, Metadata & Pattern Extraction](System-File-,-Metadata-&-Pattern-Extraction)
+> ← [Back to Home](Home) | [Next → OverTheWire - Bandit: System Files, Metadata & Pattern Extraction](System-File-,-Metadata-&-Pattern-Extraction)
