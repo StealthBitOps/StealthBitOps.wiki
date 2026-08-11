@@ -252,4 +252,5 @@ Remediation Recommendations
 2. **Sanitise and Validate Input Parameters**: Fix database injection vulnerabilities across all dynamic web components (`dashboard.php`) by using parameterised queries and prepared statements to neutralise SQL injection vectors.
 3. **Audit Sudo Configurations**: Restrict user privilege rules (`sudo -l`) meticulously. Eliminate unsafe sudo permissions on text editors like vi or vim that allow native command execution escapes into root environments.
 
-> ← [Back to Home](Home)
+---
+> ← [Back to Home](Home) | [Next → Supply Chain Attack Lab](https://github.com/StealthBitOps/supply-chain-attack-lab.git)
