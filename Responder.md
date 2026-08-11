@@ -180,4 +180,4 @@ Remediation Recommendations
 
 ---
 
-> ← [Back to Home](Home) | [Next → Three](Three)
+> ← [Back to Home](Home) | [Next → HackTheBox Labs: Three](Three)
