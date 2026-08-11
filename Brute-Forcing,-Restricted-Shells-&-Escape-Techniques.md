@@ -41,4 +41,4 @@ This guide covers advanced exploitation and forensics for **Levels 25 through 32
 
 ---
 
-> ← [Back to Home](Home) | [Metasploitable 2 - Pentest a Vulnerable Machine](Pentest-a-Vulnerable-Machine)
+> ← [Back to Home](Home) | [Next → Metasploitable 2 - Pentest a Vulnerable Machine](Pentest-a-Vulnerable-Machine)
