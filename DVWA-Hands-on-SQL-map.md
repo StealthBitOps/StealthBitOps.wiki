@@ -88,4 +88,4 @@ This lab demonstrated a complete SQL injection workflow:
 The exercise highlighted the importance of secure coding practices and how easily automation tools can exploit weak configurations.
 
 ---
-> ← [Back to Home](Home) | [Next → 404](404)
+> ← [Back to Home](Home) | [Next → TryHackMe Labs: 404](404)
