@@ -19,6 +19,7 @@
 * [WiFi Hacking 101](WiFi-Hacking-101)
 * [Linux Priv Esc](Linux-Priv-Esc)
 * [DVWA - Hands-on SQL map](DVWA-Hands-on-SQL-map)
+* [404](404)
 
 **Cyber Games UK Labs**
 * [Data Leak](Data-Leak)
