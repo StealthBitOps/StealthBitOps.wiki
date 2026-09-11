@@ -82,4 +82,4 @@
 </div>
 
 ---
-> ← [Back to Home](Home) | [Next → TryHackMe Labs: Pentesting Fundamentals](Pentesting-Fundamentals) 
+> ← [Back to Home](Home) | [Next → Hands-On Tech & Cybersecurity Skill Platforms](Hands-On-Tech-&-Cybersecurity-Skill-Platforms)
