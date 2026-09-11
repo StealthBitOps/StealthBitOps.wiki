@@ -21,4 +21,4 @@ Thanks for stopping by! Let’s make tech safer, smarter, and a little more huma
 
 ----
 
->[Next: About](About) →
+>[Next → About](About)
