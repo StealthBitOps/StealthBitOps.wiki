@@ -2,6 +2,7 @@
 * [Home](Home)
 * [About](About)
 * [Skills & Certificates](Skills-&-Certificates)
+* [Hands-On Tech & Cybersecurity Skill Platforms](Hands-On-Tech-&-Cybersecurity-Skill-Platforms)
 
 **TryHackME Labs**
 * [Pentesting Fundamentals](Pentesting-Fundamentals)
